@@ -315,7 +315,7 @@ poetry run attack_surface_approximation fuzz --elf /bin/ls --dictionary args.txt
 
 ```bash
 cd ~/opencrs/vulnerability_detection
-poetry install --no-dev
+poetry install --only main
 # build the AFL++ container with your UID/GID
 docker build --build-arg UID=$(id -u) --build-arg GID=$(id -g) \
   -t aflplusplus -f docker/Dockerfile.aflplusplus docker/
